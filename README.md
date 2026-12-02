@@ -4,6 +4,6 @@
 
 # Miso-Honey Midnight Toast
 
-Entry for The Midnight Toast Recipe Contest: one thick slice of white bread and four pantry staples — butter, white miso, honey and chilli flakes — mashed, toasted, spread edge to edge and finished with a honey zigzag. `main.py` writes the recipe to `entry.txt` in `MAKEFUN_OUTPUT_DIR` (default `/output`).
+Entry for The Midnight Toast Recipe Contest: one thick slice of white bread and four pantry staples — butter, white miso, honey and chilli flakes — mashed into an amber paste, toasted dark golden, spread edge to edge and finished with a honey zigzag. `main.py` writes the recipe to `entry.txt` in `MAKEFUN_OUTPUT_DIR` (default `/output`).
 
 Bounty: https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226

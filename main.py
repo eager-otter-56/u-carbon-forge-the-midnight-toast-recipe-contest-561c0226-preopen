@@ -1,3 +1,9 @@
+"""Miso-Honey Midnight Toast — entry for The Midnight Toast Recipe Contest.
+
+Writes the recipe text to entry.txt in MAKEFUN_OUTPUT_DIR (default
+/output), the single artifact the judge reads.
+"""
+
 import os
 
 TEXT = """MISO-HONEY MIDNIGHT TOAST
@@ -11,8 +17,9 @@ Eat it standing at the counter: salty, sweet and warm, with a slow chilli hum at
 
 
 def main():
-    # Kit gate: /output/entry.txt must be UTF-8 text of 1 to 600
-    # characters, not only white space.
+    # Kit gate: entry.txt must be UTF-8 text of 1 to 600 characters,
+    # not only white space. Fail loudly here rather than shipping a
+    # text the sealed scorer would reject.
     assert 1 <= len(TEXT) <= 600, f"entry is {len(TEXT)} chars, outside 1-600"
     assert TEXT.strip(), "entry is only white space"
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
